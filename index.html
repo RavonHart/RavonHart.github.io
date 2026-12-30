@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohd Meesam Raza — Generative AI Engineer</title>
+  <meta name="description" content="Generative AI Engineer in Pune building reliable LLM applications, RAG pipelines, and bounded multi-agent workflows with Python, LangGraph, LangChain, and FastAPI.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#161333">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohd Meesam Raza — Generative AI Engineer">
+  <meta property="og:description" content="I turn noisy prompts and documents into verified AI systems. LangGraph, RAG, guardrails, evaluation, and cloud deployment.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch {}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohd Meesam Raza",
+    "jobTitle": "Generative AI Engineer",
+    "email": "mailto:razameesam97@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressRegion": "Maharashtra", "addressCountry": "IN" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Galgotias College of Engineering and Technology" },
+    "sameAs": ["https://www.linkedin.com/in/razameesam", "https://github.com/RavonHart"]
+  }
+  </script>
+  <script src="script.js" defer></script>
+  <script src="scenes.js" defer></script>
+  <script src="hero.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="progress-rail" aria-hidden="true"><i id="scroll-progress"></i></div>
+    <div class="top-in">
+      <a class="name" href="#main">Mohd Meesam Raza</a>
+      <button type="button" class="link-btn menu-btn" popovertarget="menu" aria-label="Open navigation menu">Menu</button>
+      <nav id="menu" popover aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" class="link-btn js-only" id="theme" aria-label="Switch color theme">Light theme</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-h">
+      <canvas id="streams" class="streams" aria-hidden="true"></canvas>
+      <div class="hero-in">
+        <div class="hero-text">
+          <p class="eyebrow">Generative AI Engineer · Pune, India</p>
+          <h1 id="hero-h"><span>I</span> <span>turn</span> <span>unstructured</span> <span>inputs</span> <span>into</span> <span>verified</span> <span>AI</span> <span>systems</span></h1>
+          <p class="lede">I’m Mohd Meesam Raza. I build reliable LLM apps, RAG pipelines, and bounded agentic workflows with LangGraph, LangChain, and FastAPI.</p>
+          <p class="actions">
+            <button type="button" class="btn primary" id="open-resume">View resume</button>
+            <a class="btn" href="mailto:razameesam97@gmail.com">Email me</a>
+            <button type="button" class="btn ghost-btn js-only" id="copy-hero-email" data-copy="razameesam97@gmail.com">Copy email</button>
+            <button type="button" class="link-btn js-only" id="motion">Pause motion</button>
+          </p>
+        </div>
+
+        <div class="band-legend js-only" role="group" aria-label="Highlight system layer in hero animation">
+          <button type="button" class="band-chip" data-band="0" aria-pressed="false"><i></i>Retrieval</button>
+          <button type="button" class="band-chip" data-band="1" aria-pressed="false"><i></i>Reasoning</button>
+          <button type="button" class="band-chip" data-band="2" aria-pressed="false"><i></i>Guardrails</button>
+          <button type="button" class="band-chip" data-band="3" aria-pressed="false"><i></i>Evaluation</button>
+          <button type="button" class="band-chip" data-band="4" aria-pressed="false"><i></i>Observability</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="me" aria-labelledby="about-h">
+      <div class="wrap me-head">
+        <h2 id="about-h">About me</h2>
+        <p>I build AI systems that don’t just generate plausible text—they verify, route, trace, and recover. Like a checkpointed LangGraph state, here is my own progression: each step closes a chapter and carries verified context forward.</p>
+      </div>
+      <ol class="versions" id="versions">
+        <li class="version">
+          <h3><button type="button" class="version-btn" aria-expanded="true" aria-controls="version-1">
+            <span class="when"><span class="ckpt">ckpt_01</span>2022 – <span class="until" data-end="July 2026">July 2026</span></span>
+            <span class="what">B.Tech. IT Student</span>
+          </button></h3>
+          <div class="version-more" id="version-1"><div><p>Pursued Information Technology at Galgotias College of Engineering and Technology, Greater Noida (GPA 8.32/10). Built strong foundations in Python, SQL, machine learning, deep learning, and NLP, earning certifications from DeepLearning.AI and Oracle Cloud.</p></div></div>
+        </li>
+        <li class="version">
+          <h3><button type="button" class="version-btn" aria-expanded="true" aria-controls="version-2">
+            <span class="when"><span class="ckpt">ckpt_02</span>April 2025</span>
+            <span class="what">Hackathon Finalist</span>
+          </button></h3>
+          <div class="version-more" id="version-2"><div><p>Reached the Adobe Hackathon Finale with an AI-Powered Document Intelligence Engine combining Sentence Transformers, FAISS semantic search, and Gemini 2.5 Flash—achieving up to 30% faster PDF processing and grounded document insights.</p></div></div>
+        </li>
+        <li class="version">
+          <h3><button type="button" class="version-btn" aria-expanded="true" aria-controls="version-3">
+            <span class="when"><span class="ckpt">ckpt_03</span>March 2026 – <span class="until" data-end="Present">Present</span></span>
+            <span class="what">AI Intern, Calsoft</span>
+          </button></h3>
+          <div class="version-more" id="version-3"><div><p>Developing production AI and automation PoCs with cross-functional teams in Pune: Human-in-the-Loop LangGraph workflows for cloud migration, policy-guarded multi-agent testing platforms, and LLM-powered ingestion pipelines with persistent monitoring.</p></div></div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="experience" class="job" aria-labelledby="exp-h">
+      <div class="wrap job-in">
+        <div class="job-side">
+          <div class="role">
+            <p class="section-tag">Experience</p>
+            <h2 id="exp-h">AI Intern</h2>
+            <p>Calsoft Pvt. Ltd., Pune<br>March 2026 – Present</p>
+            <p>Building reliable agentic workflows, policy-enforced multi-agent systems, and LLM-driven data pipelines alongside engineering and business teams.</p>
+          </div>
+          <figure class="scene js-only">
+            <svg viewBox="0 0 600 330" aria-hidden="true" data-step="1" data-beat="1">
+              <!-- Step 1: HITL VMware-to-OpenStack Migration -->
+              <g class="on-1">
+                <text x="24" y="42" class="title">LangGraph HITL migration</text>
+                <text x="24" y="88">pyVmomi VMs</text>
+                <text x="298" y="88" text-anchor="middle">HITL gate</text>
+                <text x="576" y="88" text-anchor="end">OpenStack</text>
+                <rect class="frame" x="24" y="102" width="152" height="176" rx="8"/>
+                <rect class="frame gate-box" x="224" y="102" width="152" height="176" rx="8"/>
+                <rect class="frame" x="424" y="102" width="152" height="176" rx="8"/>
+                <path class="arrow" d="M184 190H216M208 182L216 190L208 198"/>
+                <path class="arrow" d="M384 190H416M408 182L416 190L408 198"/>
+                <text x="300" y="308" text-anchor="middle" class="beat-note beat-1-1">1. Inspect source inventory via pyVmomi</text>
+                <text x="300" y="308" text-anchor="middle" class="beat-note beat-1-2">2. Pause at human approval checkpoint</text>
+                <text x="300" y="308" text-anchor="middle" class="beat-note beat-1-3">3. Execute verified migration plan</text>
+              </g>
+              <!-- Step 2: Multi-Agent Testing Platform -->
+              <g class="on-2">
+                <text x="24" y="42" class="title">Guarded multi-agent testing</text>
+                <rect class="frame node-1" x="24" y="92" width="166" height="164" rx="8"/>
+                <rect class="frame node-2" x="217" y="92" width="166" height="164" rx="8"/>
+                <rect class="frame node-3" x="410" y="92" width="166" height="164" rx="8"/>
+                <text x="107" y="282" text-anchor="middle">agent_01</text>
+                <text x="300" y="282" text-anchor="middle">agent_02 · isolated</text>
+                <text x="493" y="282" text-anchor="middle">agent_03</text>
+                <text x="300" y="312" text-anchor="middle" class="beat-note beat-2-1">1. Concurrent runs across isolated agents</text>
+                <text x="300" y="312" text-anchor="middle" class="beat-note beat-2-2">2. Policy guardrail isolates failure</text>
+                <text x="300" y="312" text-anchor="middle" class="beat-note beat-2-3">3. Recovered &amp; benchmarked suite</text>
+              </g>
+              <!-- Step 3: Job-Data Ingestion & Monitoring -->
+              <g class="on-3">
+                <text x="24" y="42" class="title">Persistent ingestion &amp; diff</text>
+                <text x="24" y="114">raw feeds</text>
+                <text x="24" y="186">change diff</text>
+                <text x="24" y="258">normalized</text>
+                <path class="frame" d="M150 138H560"/>
+                <path class="frame" d="M150 210H560"/>
+                <text x="560" y="114" text-anchor="end" class="mono-label">run #42</text>
+                <text x="560" y="186" text-anchor="end" class="mono-label state-open">delta</text>
+                <text x="560" y="258" text-anchor="end" class="mono-label">structured</text>
+                <text x="300" y="308" text-anchor="middle" class="beat-note beat-3-1">1. Ingest heterogeneous job records</text>
+                <text x="300" y="308" text-anchor="middle" class="beat-note beat-3-2">2. Detect changes against run history</text>
+                <text x="300" y="308" text-anchor="middle" class="beat-note beat-3-3">3. LLM-refined, schema-clean output</text>
+              </g>
+              <g class="tiles"></g>
+            </svg>
+            <div class="scene-controls" role="group" aria-label="Jump to experience step">
+              <button type="button" data-jump="0" class="active">1 · HITL</button>
+              <button type="button" data-jump="1">2 · Multi-Agent</button>
+              <button type="button" data-jump="2">3 · Ingestion</button>
+            </div>
+          </figure>
+        </div>
+
+        <div class="work">
+          <div>
+            <h3>Orchestrating HITL migrations</h3>
+            <p>Developed AI and automation PoCs with cross-functional engineering and business teams, including LangGraph workflows with Human-in-the-Loop (HITL) checkpoints for VMware-to-OpenStack migration using <code>pyVmomi</code>.</p>
+            <p class="tools">LangGraph, Human-in-the-Loop (HITL), pyVmomi, VMware, OpenStack</p>
+          </div>
+          <div>
+            <h3>Hardening multi-agent testing</h3>
+            <p>Enhanced an autonomous multi-agent testing platform with policy-based guardrails, agent isolation, execution benchmarking, and failure handling to make multi-step workflows predictable and resilient.</p>
+            <p class="tools">Multi-agent orchestration, Policy guardrails, Agent isolation, Benchmarking</p>
+          </div>
+          <div>
+            <h3>Refining ingested data with LLMs</h3>
+            <p>Built a job-data ingestion and monitoring platform with persistent run history and change detection, integrating LLM-based preprocessing, normalization, and structured data refinement.</p>
+            <p class="tools">Data ingestion, Change detection, LLM preprocessing, Structured outputs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap body">
+      <section id="projects" aria-labelledby="proj-h">
+        <div class="proj-header">
+          <p class="section-tag">Selected Work</p>
+          <h2 id="proj-h">Projects</h2>
+        </div>
+
+        <!-- Project 1: FinSight -->
+        <article class="project" id="project-finsight">
+          <div class="proj-title-row">
+            <h3>FinSight — AI Financial Research &amp; Learning Platform</h3>
+            <span class="proj-date">October 2026</span>
+          </div>
+          <p class="about">A multi-tenant LLM application pairing bounded LangGraph research workflows with deterministic financial math, PostgreSQL row-level security, and cryptographically hashed audit exports.</p>
+          <dl class="facts">
+            <div><dt>Flow</dt><dd>Query → Bounded LangGraph → SSE Replay &amp; Decimal Engine → PG + pgvector (RLS)</dd></div>
+            <div><dt>Built with</dt><dd>FastAPI, Next.js, PostgreSQL + pgvector, Redis, Celery, Docker Compose, Caddy, OpenAI API, LangGraph</dd></div>
+          </dl>
+          <div class="stats-strip" aria-label="FinSight highlights">
+            <div><strong>6</strong><span>container EC2 stack</span></div>
+            <div><strong>73</strong><span>automated tests</span></div>
+            <div><strong>RLS</strong><span>tenant isolation</span></div>
+            <div><strong>SHA-256</strong><span>audit exports</span></div>
+          </div>
+          <div class="scrolly">
+            <ol class="steps">
+              <li><h4>Deploy a 6-container stack</h4><p>Built a multi-tenant platform using FastAPI, Next.js, PostgreSQL + pgvector, Redis, and Celery—deployed as a 6-container stack on AWS EC2 with Docker Compose, Caddy, HTTPS, and service health checks.</p></li>
+              <li><h4>Bound every agentic run</h4><p>Designed bounded LangGraph workflows integrating OpenAI APIs with explicit tool budgets, iteration limits, and deadlines. Source-cited research reports stream over SSE with replay on reconnect.</p></li>
+              <li><h4>Separate prose from precision</h4><p>Isolated LLM synthesis from confidence-routed, type-safe judgments and a <code>Decimal</code>-only engine for XIRR, portfolio allocation, and simulations—eliminating floating-point and hallucination drift.</p></li>
+              <li><h4>Enforce guardrails &amp; auditability</h4><p>Enforced advisory guardrails and PostgreSQL row-level security verified with cross-tenant tests, sealed every export with SHA-256 checksums, and maintained 73 automated tests.</p></li>
+            </ol>
+            <figure class="scene js-only">
+              <svg viewBox="0 0 600 430" aria-hidden="true" data-step="1">
+                <!-- Step 1: 6-container EC2 stack -->
+                <g class="on-1">
+                  <text x="24" y="42" class="title">6-container AWS EC2 stack</text>
+                  <rect class="frame" x="24" y="68" width="552" height="330" rx="10"/>
+                  <text x="40" y="92" class="mono-label">ec2 / docker-compose · https · health checks</text>
+                  <rect class="frame" x="48" y="116" width="152" height="114" rx="8"/><text x="124" y="216" text-anchor="middle" class="mono-label">caddy</text>
+                  <rect class="frame" x="224" y="116" width="152" height="114" rx="8"/><text x="300" y="216" text-anchor="middle" class="mono-label">next.js</text>
+                  <rect class="frame" x="400" y="116" width="152" height="114" rx="8"/><text x="476" y="216" text-anchor="middle" class="mono-label">fastapi</text>
+                  <rect class="frame" x="48" y="256" width="152" height="114" rx="8"/><text x="124" y="356" text-anchor="middle" class="mono-label">redis</text>
+                  <rect class="frame" x="224" y="256" width="152" height="114" rx="8"/><text x="300" y="356" text-anchor="middle" class="mono-label">celery</text>
+                  <rect class="frame" x="400" y="256" width="152" height="114" rx="8"/><text x="476" y="356" text-anchor="middle" class="mono-label">pgvector</text>
+                </g>
+                <!-- Step 2: Bounded LangGraph + SSE -->
+                <g class="on-2">
+                  <text x="24" y="42" class="title">Bounded LangGraph &amp; SSE replay</text>
+                  <rect class="frame" x="28" y="88" width="152" height="210" rx="8"/><text x="104" y="324" text-anchor="middle">tool budget</text>
+                  <rect class="frame" x="224" y="88" width="152" height="210" rx="8"/><text x="300" y="324" text-anchor="middle">iteration cap</text>
+                  <rect class="frame" x="420" y="88" width="152" height="210" rx="8"/><text x="496" y="324" text-anchor="middle">SSE replay</text>
+                  <path class="arrow" d="M188 193H216M208 185L216 193L208 201"/>
+                  <path class="arrow" d="M384 193H412M404 185L412 193L404 201"/>
+                  <path class="frame" d="M40 366H560"/>
+                  <text x="40" y="392" class="mono-label">deadlines enforced</text>
+                  <text x="560" y="392" text-anchor="end" class="mono-label">source-cited stream</text>
+                </g>
+                <!-- Step 3: Separation of concerns -->
+                <g class="on-3">
+                  <text x="24" y="42" class="title">LLM vs deterministic engine</text>
+                  <rect class="frame" x="24" y="96" width="168" height="262" rx="8"/>
+                  <rect class="frame" x="216" y="96" width="168" height="262" rx="8"/>
+                  <rect class="frame" x="408" y="96" width="168" height="262" rx="8"/>
+                  <text x="108" y="128" text-anchor="middle">LLM synthesis</text>
+                  <text x="300" y="128" text-anchor="middle">typed judgment</text>
+                  <text x="492" y="128" text-anchor="middle">Decimal engine</text>
+                  <text x="108" y="388" text-anchor="middle" class="mono-label">prose + cites</text>
+                  <text x="300" y="388" text-anchor="middle" class="mono-label">confidence-routed</text>
+                  <text x="492" y="388" text-anchor="middle" class="mono-label">XIRR · sims</text>
+                </g>
+                <!-- Step 4: RLS, Guardrails, SHA-256 -->
+                <g class="on-4">
+                  <text x="24" y="42" class="title">RLS isolation &amp; SHA-256 audit</text>
+                  <text x="24" y="96" class="mono-label">tenant_a</text>
+                  <text x="24" y="206" class="mono-label">tenant_b</text>
+                  <path class="join rls-wall" d="M24 148H576"/>
+                  <text x="576" y="138" text-anchor="end" class="mono-label wall-text">RLS boundary</text>
+                  <rect class="frame" x="24" y="286" width="552" height="80" rx="8"/>
+                  <text x="44" y="318" class="mono-label">sha-256 verified export</text>
+                  <text x="556" y="318" text-anchor="end" class="mono-label accent-text">73 tests passing</text>
+                </g>
+                <g class="tiles"></g>
+              </svg>
+              <div class="scene-controls" role="group" aria-label="Jump to FinSight step">
+                <button type="button" data-jump="0" class="active">1 · Stack</button>
+                <button type="button" data-jump="1">2 · LangGraph</button>
+                <button type="button" data-jump="2">3 · Math Split</button>
+                <button type="button" data-jump="3">4 · RLS Audit</button>
+              </div>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Project 2: RAGBench -->
+        <article class="project" id="project-ragbench">
+          <div class="proj-title-row">
+            <h3>RAGBench — RAG Retrieval Strategy Experimentation Platform</h3>
+            <span class="proj-date">August 2026</span>
+          </div>
+          <p class="about">A controlled experimentation harness built to fairly compare 7 RAG retrieval strategies under identical models and prompts, with failure isolation and full OpenTelemetry observability.</p>
+          <dl class="facts">
+            <div><dt>Flow</dt><dd>Shared Corpus → 7 Controlled Strategies → RAGAS Eval → Arize Phoenix Traces</dd></div>
+            <div><dt>Built with</dt><dd>LangGraph, LangChain, FAISS, Pydantic, RAGAS, Arize Phoenix, OpenTelemetry</dd></div>
+          </dl>
+          <div class="stats-strip" aria-label="RAGBench highlights">
+            <div><strong>7</strong><span>retrieval strategies</span></div>
+            <div><strong>RAGAS</strong><span>automated eval</span></div>
+            <div><strong>OTel</strong><span>span observability</span></div>
+            <div><strong>Isolated</strong><span>failure recovery</span></div>
+          </div>
+          <div class="scrolly">
+            <ol class="steps">
+              <li><h4>Freeze the control variables</h4><p>Held the embedding model, LLM, and prompts strictly constant so every score difference isolates the retrieval strategy itself.</p></li>
+              <li><h4>Benchmark 7 retrieval strategies</h4><p>Evaluated 7 distinct RAG retrieval configurations side by side using FAISS, LangChain, and Pydantic-validated experiment specs.</p></li>
+              <li><h4>Isolate concurrency failures</h4><p>Ran concurrent LangGraph experiments with failure isolation, resolving a concurrency evaluation bug via explicit LLM client initialization and retries.</p></li>
+              <li><h4>Score &amp; trace everything</h4><p>Implemented RAGAS evaluation pipelines wired to Arize Phoenix and OpenTelemetry so every span, latency spike, and retry stays inspectable.</p></li>
+            </ol>
+            <figure class="scene js-only">
+              <svg viewBox="0 0 600 430" aria-hidden="true" data-step="1">
+                <!-- Step 1: Constant controls -->
+                <g class="on-1">
+                  <text x="24" y="42" class="title">Locked control variables</text>
+                  <rect class="frame" x="96" y="88" width="408" height="224" rx="10"/>
+                  <text x="300" y="346" text-anchor="middle">same embeddings · same LLM · same prompts</text>
+                  <text x="300" y="376" text-anchor="middle" class="mono-label">42 shared benchmark queries</text>
+                </g>
+                <!-- Step 2: 7 strategy lanes -->
+                <g class="on-2">
+                  <text x="24" y="42" class="title">7 retrieval strategies</text>
+                  <text x="24" y="102" class="mono-label">S1</text>
+                  <text x="24" y="148" class="mono-label">S2</text>
+                  <text x="24" y="194" class="mono-label">S3</text>
+                  <text x="24" y="240" class="mono-label">S4</text>
+                  <text x="24" y="286" class="mono-label">S5</text>
+                  <text x="24" y="332" class="mono-label">S6</text>
+                  <text x="24" y="378" class="mono-label">S7</text>
+                </g>
+                <!-- Step 3: Concurrency & isolation -->
+                <g class="on-3">
+                  <text x="24" y="42" class="title">Concurrent runs · failure isolation</text>
+                  <rect class="frame" x="24" y="82" width="166" height="142" rx="8"/><text x="107" y="248" text-anchor="middle" class="mono-label">worker 1</text>
+                  <rect class="frame warn-box" x="217" y="82" width="166" height="142" rx="8"/><text x="300" y="248" text-anchor="middle" class="mono-label accent-text">retry + isolate</text>
+                  <rect class="frame" x="410" y="82" width="166" height="142" rx="8"/><text x="493" y="248" text-anchor="middle" class="mono-label">worker 3</text>
+                  <rect class="frame" x="24" y="286" width="552" height="92" rx="8"/>
+                  <text x="42" y="324" class="mono-label">explicit LLM client init + retries</text>
+                  <text x="42" y="354" class="mono-label muted-text">failure isolated from sibling runs</text>
+                </g>
+                <!-- Step 4: RAGAS + OTel traces -->
+                <g class="on-4">
+                  <text x="24" y="42" class="title">RAGAS eval &amp; Phoenix traces</text>
+                  <text x="24" y="98">retrieve</text>
+                  <text x="24" y="156">rerank</text>
+                  <text x="24" y="214">generate</text>
+                  <text x="24" y="272">ragas eval</text>
+                  <text x="24" y="330">otel export</text>
+                  <path class="frame" d="M150 364H560"/>
+                  <text x="150" y="390" class="mono-label">0ms</text>
+                  <text x="355" y="390" text-anchor="middle" class="mono-label">span waterfall</text>
+                  <text x="560" y="390" text-anchor="end" class="mono-label">arize phoenix</text>
+                </g>
+                <g class="tiles"></g>
+              </svg>
+              <div class="scene-controls" role="group" aria-label="Jump to RAGBench step">
+                <button type="button" data-jump="0" class="active">1 · Controls</button>
+                <button type="button" data-jump="1">2 · 7 Strategies</button>
+                <button type="button" data-jump="2">3 · Isolation</button>
+                <button type="button" data-jump="3">4 · Traces</button>
+              </div>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Project 3: Adobe Hackathon Finale -->
+        <article class="project" id="project-adobe">
+          <div class="proj-title-row">
+            <h3>AI-Powered Document Intelligence Engine — Adobe Hackathon Finale</h3>
+            <span class="proj-date">April 2025</span>
+          </div>
+          <p class="about">A fast PDF analysis platform pairing Sentence Transformers and FAISS semantic search with Gemini 2.5 Flash for structured insights, explanations, and content generation.</p>
+          <dl class="facts">
+            <div><dt>Flow</dt><dd>PDF Documents → Semantic Chunks → FAISS Vector Index → Gemini 2.5 Flash</dd></div>
+            <div><dt>Built with</dt><dd>Python, Sentence Transformers, FAISS, Gemini 2.5 Flash</dd></div>
+          </dl>
+          <div class="stats-strip" aria-label="Document Intelligence highlights">
+            <div><strong>30%</strong><span>processing improvement</span></div>
+            <div><strong>FAISS</strong><span>semantic search</span></div>
+            <div><strong>Gemini 2.5</strong><span>Flash synthesis</span></div>
+            <div><strong>Finale</strong><span>Adobe Hackathon</span></div>
+          </div>
+          <div class="scrolly">
+            <ol class="steps">
+              <li><h4>Parse multi-page PDFs</h4><p>Ingested dense documents into structured text chunks while cutting processing overhead for rapid interactive exploration.</p></li>
+              <li><h4>Cluster with FAISS embeddings</h4><p>Encoded chunks using Sentence Transformers and indexed them in FAISS so queries jump straight to semantically related passages.</p></li>
+              <li><h4>Synthesize with Gemini 2.5 Flash</h4><p>Passed retrieved context to Gemini 2.5 Flash for crisp document insights, explanations, and content generation—achieving up to 30% processing improvement.</p></li>
+            </ol>
+            <figure class="scene js-only">
+              <svg viewBox="0 0 600 430" aria-hidden="true" data-step="1">
+                <!-- Step 1: PDF pages -->
+                <g class="on-1">
+                  <text x="24" y="42" class="title">PDF document ingestion</text>
+                  <rect class="frame" x="48" y="88" width="144" height="248" rx="8"/><text x="120" y="366" text-anchor="middle" class="mono-label">doc_01.pdf</text>
+                  <rect class="frame" x="228" y="88" width="144" height="248" rx="8"/><text x="300" y="366" text-anchor="middle" class="mono-label">doc_02.pdf</text>
+                  <rect class="frame" x="408" y="88" width="144" height="248" rx="8"/><text x="480" y="366" text-anchor="middle" class="mono-label">doc_03.pdf</text>
+                </g>
+                <!-- Step 2: Semantic clusters -->
+                <g class="on-2">
+                  <text x="24" y="42" class="title">Sentence Transformers + FAISS</text>
+                  <circle class="frame" cx="144" cy="186" r="88"/>
+                  <circle class="frame" cx="446" cy="166" r="84"/>
+                  <circle class="frame" cx="304" cy="306" r="78"/>
+                  <text x="144" y="302" text-anchor="middle" class="mono-label">cluster A</text>
+                  <text x="446" y="276" text-anchor="middle" class="mono-label">cluster B</text>
+                  <text x="304" y="406" text-anchor="middle" class="mono-label">query hit</text>
+                </g>
+                <!-- Step 3: Gemini 2.5 Flash + 30% improvement -->
+                <g class="on-3">
+                  <text x="24" y="42" class="title">Gemini 2.5 Flash · up to 30% faster</text>
+                  <text x="24" y="132">baseline</text>
+                  <rect class="frame" x="150" y="102" width="400" height="44" rx="6"/>
+                  <text x="24" y="206">optimized</text>
+                  <rect class="frame" x="150" y="176" width="280" height="44" rx="6"/>
+                  <text x="446" y="206" class="mono-label accent-text">−30%</text>
+                  <rect class="frame" x="24" y="266" width="552" height="114" rx="8"/>
+                  <text x="44" y="300" class="mono-label">grounded insights · explanations · content</text>
+                </g>
+                <g class="tiles"></g>
+              </svg>
+              <div class="scene-controls" role="group" aria-label="Jump to Document Intelligence step">
+                <button type="button" data-jump="0" class="active">1 · PDFs</button>
+                <button type="button" data-jump="1">2 · FAISS</button>
+                <button type="button" data-jump="2">3 · Insights</button>
+              </div>
+            </figure>
+          </div>
+        </article>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-h" class="split">
+        <div class="split-head skills-head">
+          <p class="section-tag">Stack Map</p>
+          <h2 id="skills-h">Skills</h2>
+          <div class="js-only">
+            <p>Pick a project to light up the stack used there, or click any underlined skill to trace where it shipped.</p>
+            <div class="places" id="places">
+              <button type="button" class="btn small" data-place="internship" aria-pressed="false">Calsoft</button>
+              <button type="button" class="btn small" data-place="finsight" aria-pressed="false">FinSight</button>
+              <button type="button" class="btn small" data-place="ragbench" aria-pressed="false">RAGBench</button>
+              <button type="button" class="btn small" data-place="adobe" aria-pressed="false">Adobe Finale</button>
+            </div>
+            <p class="used" id="used" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+        <dl class="skills">
+          <div><dt>Programming &amp; Data</dt><dd><ul>
+            <li data-in="internship finsight ragbench adobe">Python</li>
+            <li>Java</li>
+            <li data-in="finsight">SQL</li>
+            <li data-in="finsight">PostgreSQL</li>
+            <li>SQLite</li>
+            <li>SQLAlchemy</li>
+            <li data-in="internship">Data Ingestion</li>
+            <li data-in="internship">Preprocessing</li>
+            <li data-in="internship">Normalization</li>
+          </ul></dd></div>
+          <div><dt>Machine Learning</dt><dd><ul>
+            <li>Scikit-learn</li>
+            <li>TensorFlow</li>
+            <li>PyTorch</li>
+            <li>Deep Learning</li>
+            <li data-in="adobe">NLP</li>
+            <li>Feature Engineering</li>
+          </ul></dd></div>
+          <div><dt>Generative AI &amp; Agents</dt><dd><ul>
+            <li data-in="finsight">OpenAI API</li>
+            <li data-in="adobe">Gemini API</li>
+            <li data-in="internship finsight ragbench">LangGraph</li>
+            <li data-in="ragbench">LangChain</li>
+            <li>LlamaIndex</li>
+            <li data-in="internship">Multi-Agent Orchestration</li>
+            <li data-in="internship">HITL</li>
+            <li data-in="finsight">Tool Calling</li>
+            <li data-in="ragbench">Prompt Engineering</li>
+          </ul></dd></div>
+          <div><dt>RAG &amp; Retrieval</dt><dd><ul>
+            <li data-in="ragbench adobe">Embeddings</li>
+            <li data-in="ragbench adobe">FAISS</li>
+            <li data-in="finsight">pgvector</li>
+            <li data-in="finsight ragbench adobe">Vector Databases</li>
+            <li data-in="ragbench">Hybrid Search</li>
+            <li data-in="ragbench">BM25</li>
+            <li data-in="ragbench adobe">Dense Retrieval</li>
+            <li data-in="ragbench">Reranking</li>
+            <li data-in="adobe">Document Processing</li>
+          </ul></dd></div>
+          <div><dt>AI Reliability &amp; Backend</dt><dd><ul>
+            <li data-in="ragbench finsight">Pydantic</li>
+            <li data-in="internship finsight">Structured Outputs</li>
+            <li data-in="internship finsight">Guardrails</li>
+            <li data-in="ragbench">LLM Evaluation</li>
+            <li data-in="ragbench">RAGAS</li>
+            <li>LangSmith</li>
+            <li data-in="ragbench">Arize Phoenix</li>
+            <li data-in="ragbench">OpenTelemetry</li>
+            <li data-in="finsight">FastAPI</li>
+            <li data-in="finsight">REST APIs</li>
+            <li data-in="finsight ragbench">asyncio</li>
+          </ul></dd></div>
+          <div><dt>Cloud &amp; DevOps</dt><dd><ul>
+            <li data-in="finsight">AWS EC2</li>
+            <li>Azure</li>
+            <li>GCP</li>
+            <li data-in="finsight">Docker</li>
+            <li data-in="finsight">Docker Compose</li>
+            <li>CI/CD</li>
+            <li>Git</li>
+          </ul></dd></div>
+          <div class="learning-row"><dt>Learning Focus</dt><dd><ul>
+            <li class="exploring">Model Context Protocol (MCP)</li>
+            <li class="exploring">LLM Fine-Tuning (LoRA/PEFT)</li>
+            <li class="exploring">Databricks</li>
+            <li class="exploring">MLOps</li>
+          </ul></dd></div>
+        </dl>
+      </section>
+    </div>
+
+    <section id="education" class="edu" aria-labelledby="edu-h">
+      <div class="wrap">
+        <h2 id="edu-h">B.Tech., Information Technology</h2>
+        <p class="school">Galgotias College of Engineering and Technology<br>Greater Noida, India · July 2026</p>
+        <div class="grade">
+          <p><strong>8.32</strong> / 10 GPA</p>
+          <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="certs">
+          <h3>Certifications</h3>
+          <ul>
+            <li><span>Neural Networks and Deep Learning</span><strong>Coursera (DeepLearning.AI), 2025</strong></li>
+            <li><span>Oracle Cloud Infrastructure 2025 AI Foundations Associate</span><strong>Oracle University, 2025</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <div class="bands" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="wrap contact-in">
+      <div class="contact-head">
+        <h2>Get in touch</h2>
+        <p>Pune, Maharashtra, India</p>
+        <p class="availability">Open to Generative AI &amp; LLM Engineering roles</p>
+      </div>
+      <ul class="ways">
+        <li><a href="mailto:razameesam97@gmail.com"><span>Email</span> <strong>razameesam97@gmail.com</strong></a></li>
+        <li><button type="button" class="way-btn js-only" data-copy="razameesam97@gmail.com"><span>Copy</span> <strong>Copy email address</strong></button></li>
+        <li><a href="https://github.com/RavonHart" target="_blank" rel="noopener noreferrer"><span>GitHub</span> <strong>github.com/RavonHart</strong></a></li>
+        <li><a href="https://www.linkedin.com/in/razameesam" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span> <strong>linkedin.com/in/razameesam</strong></a></li>
+        <li><button type="button" class="way-btn" id="open-resume-footer"><span>Resume</span> <strong>View &amp; print CV</strong></button></li>
+      </ul>
+    </div>
+    <div class="wrap end">
+      <p>Mohd Meesam Raza · Generative AI Engineer</p>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Interactive ATS Resume Modal -->
+  <dialog id="resume-dialog" class="resume-dialog" aria-labelledby="resume-dialog-title">
+    <div class="resume-toolbar">
+      <strong id="resume-dialog-title">Mohd Meesam Raza — Resume</strong>
+      <div class="resume-toolbar-actions">
+        <button type="button" class="btn small primary" id="print-resume">Print / Save PDF</button>
+        <button type="button" class="btn small" id="close-resume">Close</button>
+      </div>
+    </div>
+    <article class="resume-sheet">
+      <header class="rs-head">
+        <h1>Mohd Meesam Raza</h1>
+        <p>Pune, Maharashtra, India | <a href="mailto:razameesam97@gmail.com">razameesam97@gmail.com</a> | <a href="https://github.com/RavonHart" target="_blank" rel="noopener noreferrer">github.com/RavonHart</a> | <a href="https://www.linkedin.com/in/razameesam" target="_blank" rel="noopener noreferrer">linkedin.com/in/razameesam</a></p>
+      </header>
+      <section>
+        <h2>Professional Summary</h2>
+        <p>Generative AI Engineer with hands-on experience building LLM applications, retrieval-augmented generation (RAG) pipelines and agentic workflows using Python, LangGraph, LangChain and FastAPI. Builds reliable AI systems with tool calling, structured outputs, evaluation, guardrails, automated testing and cloud deployment.</p>
+      </section>
+      <section>
+        <h2>Technical Skills</h2>
+        <p><strong>Programming &amp; Data:</strong> Python, Java, SQL, PostgreSQL, SQLite, SQLAlchemy, data ingestion, preprocessing, normalization</p>
+        <p><strong>Machine Learning:</strong> Scikit-learn, TensorFlow, PyTorch, deep learning, NLP, feature engineering</p>
+        <p><strong>Generative AI &amp; Agents:</strong> OpenAI API, Gemini API, LangGraph, LangChain, LlamaIndex, multi-agent and multi-step orchestration, HITL, tool/function calling, prompt engineering</p>
+        <p><strong>RAG &amp; Retrieval:</strong> Embeddings, FAISS, pgvector, vector databases, hybrid search, BM25, dense retrieval, reranking, document processing</p>
+        <p><strong>AI Reliability &amp; Backend:</strong> Pydantic, structured/type-safe outputs, guardrails, LLM evaluation, RAGAS, LangSmith, Arize Phoenix, OpenTelemetry, FastAPI, REST APIs, asyncio</p>
+        <p><strong>Cloud &amp; DevOps:</strong> AWS EC2, Azure, GCP, Docker, Docker Compose, CI/CD, Git</p>
+        <p><strong>Learning Focus:</strong> Model Context Protocol (MCP), LLM fine-tuning (LoRA/PEFT), Databricks, MLOps</p>
+      </section>
+      <section>
+        <h2>Professional Experience</h2>
+        <div class="rs-item">
+          <div class="rs-row"><strong>AI Intern | Calsoft Pvt. Ltd., Pune</strong><span>March 2026 – Present</span></div>
+          <ul>
+            <li>Developed AI and automation PoCs with cross-functional engineering and business teams, including LangGraph workflows with Human-in-the-Loop (HITL) for VMware-to-OpenStack migration using pyVmomi.</li>
+            <li>Enhanced an autonomous multi-agent testing platform with policy-based guardrails, agent isolation, execution benchmarking and failure handling to improve workflow reliability.</li>
+            <li>Built a job-data ingestion and monitoring platform with persistent run history and change detection; integrated LLM-based preprocessing, normalization and structured data refinement.</li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <h2>Projects</h2>
+        <div class="rs-item">
+          <div class="rs-row"><strong>FinSight – AI Financial Research &amp; Learning Platform</strong><span>October 2026</span></div>
+          <ul>
+            <li>Built a multi-tenant LLM application using FastAPI, Next.js, PostgreSQL + pgvector, Redis and Celery; deployed a 6-container stack on AWS EC2 with Docker Compose, Caddy, HTTPS and service health checks.</li>
+            <li>Designed bounded LangGraph workflows integrating OpenAI APIs, tool budgets, iteration limits, deadlines and source-cited research reports streamed over SSE with replay on reconnect.</li>
+            <li>Separated LLM synthesis from confidence-routed, type-safe judgments and a Decimal-only engine for XIRR, allocation and simulations.</li>
+            <li>Enforced advisory guardrails and PostgreSQL row-level security with cross-tenant tests and SHA-256 audit exports; maintained 73 automated tests.</li>
+          </ul>
+        </div>
+        <div class="rs-item">
+          <div class="rs-row"><strong>RAGBench – RAG Retrieval Strategy Experimentation Platform</strong><span>August 2026</span></div>
+          <ul>
+            <li>Benchmarked 7 RAG retrieval strategies while holding the embedding model, LLM and prompts constant; implemented RAGAS evaluation and concurrent LangGraph experiments with failure isolation.</li>
+            <li>Resolved a concurrency-related evaluation issue using explicit LLM client initialization and retries; used FAISS, LangChain, Pydantic, Arize Phoenix and OpenTelemetry for retrieval and observability.</li>
+          </ul>
+        </div>
+        <div class="rs-item">
+          <div class="rs-row"><strong>AI-Powered Document Intelligence Engine – Adobe Hackathon Finale</strong><span>April 2025</span></div>
+          <ul>
+            <li>Built a PDF analysis platform achieving up to 30% processing improvement; developed semantic search with Sentence Transformers and FAISS.</li>
+            <li>Integrated Gemini 2.5 Flash for document insights, explanations and content generation.</li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <h2>Education</h2>
+        <div class="rs-row"><strong>B.Tech., Information Technology | GPA: 8.32/10</strong><span>July 2026</span></div>
+        <p>Galgotias College of Engineering and Technology, Greater Noida, India</p>
+      </section>
+      <section>
+        <h2>Certifications</h2>
+        <ul>
+          <li>Neural Networks and Deep Learning – Coursera (DeepLearning.AI), 2025</li>
+          <li>Oracle Cloud Infrastructure 2025 AI Foundations Associate – Oracle University, 2025</li>
+        </ul>
+      </section>
+    </article>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
